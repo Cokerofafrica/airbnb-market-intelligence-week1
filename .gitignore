@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/*.duckdb
+data/processed/powerbi/*.csv
+!data/processed/powerbi/city_currency.csv

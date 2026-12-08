@@ -1,0 +1,11 @@
+city,currency_code,currency_name,rate_to_usd,rate_source,rate_date
+Bangkok,THB,Thai baht,,,
+Cape Town,ZAR,South African rand,,,
+Hong Kong,HKD,Hong Kong dollar,,,
+Istanbul,TRY,Turkish lira,,,
+Mexico City,MXN,Mexican peso,,,
+New York,USD,United States dollar,,,
+Paris,EUR,Euro,,,
+Rio de Janeiro,BRL,Brazilian real,,,
+Rome,EUR,Euro,,,
+Sydney,AUD,Australian dollar,,,
